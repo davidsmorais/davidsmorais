@@ -6,10 +6,6 @@
 
 ## About me 👇
 
-🔭 I’m currently working on 
-  - [Kuro 🖤](https://github.com/davidsmorais/kuro/)
-  - [Pennylane 💼](https://www.pennylane.tech/)
-
 👯 I’m looking to collaborate on
   - Tech Articles
   - Testing Products
