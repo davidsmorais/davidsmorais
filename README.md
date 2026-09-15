@@ -47,8 +47,7 @@ Self-taught, humanities background, pivoted into code and never looked back. The
 | 🤼 | **Booker Blitz** | A wrestling promotion sim. Tauri + TypeScript + Supabase, Steam Early Access bound. Book the shows, tank the ratings, blame the booker. |
 | 🪄 | **hocus** | Wizard-themed multi-agent AI harness generator. Yes, the name is a pun. No, I will not apologise. |
 | 🗂️ | **MCPocket** | Syncs MCP configs across Claude and OpenCode so you stop copy-pasting JSON like it's 2023. |
-| 📓 | **Jutsu Codex** | Local-first Tauri/React knowledge base where notes can actually run. |
-| 🪟 | **pane** | Windows-native multi-agent dashboard built on Tauri 2. An agentic dev environment that doesn't assume you own a Mac. |
+| 💎 | **Vitreus** | An obsidian based personal assistant + note taker
 
 Plus a stack of Claude skills that automate most of my week. The weekly review writes itself now, which is either efficiency or laziness. 🤷
 
