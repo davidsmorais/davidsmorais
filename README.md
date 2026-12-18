@@ -48,6 +48,7 @@ Self-taught, humanities background, pivoted into code and never looked back. The
 | 🪄 | **hocus** | Wizard-themed multi-agent AI harness generator. Yes, the name is a pun. No, I will not apologise. |
 | 🗂️ | **MCPocket** | Syncs MCP configs across Claude and OpenCode so you stop copy-pasting JSON like it's 2023. |
 | 💎 | **Vitreus** | An obsidian based personal assistant + note taker
+| 🔷 | **[Hextab](https://hextab.app)** | Changelogs, public roadmaps and player feedback for indie devs, with optional Steam integration. Early access soon. |
 
 Plus a stack of Claude skills that automate most of my week. The weekly review writes itself now, which is either efficiency or laziness. 🤷
 
